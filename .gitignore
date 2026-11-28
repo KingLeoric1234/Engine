@@ -1,0 +1,26 @@
+# ---- 编译产物 ----
+build/
+*.o
+*.obj
+*.dll
+*.exe
+*.lib
+*.pdb
+*.ilk
+*.exp
+.vs/
+Debug/
+Release/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
