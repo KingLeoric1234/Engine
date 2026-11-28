@@ -8,4 +8,5 @@ If you are interested in the results, please view the Simulation\output\simulati
 
 If you are interested in the simulation views, please see the Simulation\visualize\viewer.py. Clone my repository and click it if you have suitable modules in your machine. Also you can check it with AI.
 
-Cause the VPN went lots of wrong, the image that introduced the simulation results is not be successfully uploaded.
+The simulate visulization:
+<img width="1917" height="1017" alt="Screenshot 2026-11-26 185055" src="https://github.com/user-attachments/assets/7bae4425-da52-41c9-86e6-9f1905ab27c5" />
