@@ -2,7 +2,7 @@ The core physics code puts in the Physics.c and Physics.h. The core math calcula
 
 The physics.c and Math.c expressed the algorithms.
 
-Meanwhile, the Physics.h and Math.h defined the variation, structs, and the functions we will use.
+Meanwhile, the Physics.h and Math.h declared the variation, structs, and the functions we will use.
 
 If you are interested in the results, please view the Simulation\output\simulation_trace.csv, which puts the data that I simulated a simpliest environment in my engine. Verified the feasiblity of my engine.
 
